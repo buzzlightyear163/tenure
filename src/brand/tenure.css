@@ -1,0 +1,326 @@
+/* TENURE: the hero scenes in src/brand/scenes/. Theme variables where the theme decides, fixed tones where the object does. */
+
+.hero-wide:has(.rg) {
+  height: auto;
+  margin-top: 26px;
+}
+.hero-wide:has(.rg) > .scene-glow {
+  display: none;
+}
+.hero-wide .vis-fit.rg {
+  position: relative;
+  inset: auto;
+}
+
+/* the centered hero, tight enough for the scene to show on the first screen */
+.hero-center:has(.rg) {
+  padding-top: 30px;
+}
+.hero-center:has(.rg) .hero-eyebrow {
+  margin-bottom: 14px;
+}
+.hero-center:has(.rg) .h-display {
+  font-size: calc(clamp(50px, 6.3vw, 96px) * var(--display-scale));
+  line-height: 0.98;
+  margin-bottom: 20px;
+}
+.hero-center:has(.rg) .lead {
+  max-width: 660px;
+  font-size: 17px;
+  margin-bottom: 24px;
+}
+.hero-center:has(.rg) .hero-cta {
+  margin-bottom: 14px;
+}
+@media (max-width: 640px) {
+  .hero-center:has(.rg) .h-display {
+    font-size: calc(60px * var(--display-scale));
+  }
+}
+
+/* ───────── the rings ───────── */
+.rg {
+  --k0: #2457f5;
+  --k1: #13306e;
+  --k2: #4fa3ff;
+  --k3: #6b5cff;
+  --k4: #1c9e92;
+  --k5: #a99bff;
+  --k6: #8cb4ff;
+  container-type: inline-size;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+.rg-card {
+  width: 100%;
+  max-width: 1060px;
+  display: grid;
+  grid-template-columns: 400px 1fr;
+  gap: 34px;
+  align-items: center;
+  padding: 30px 34px 30px 30px;
+  border-radius: 28px;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  box-shadow: 0 40px 90px -50px rgb(var(--shadow-rgb) / 0.45);
+  text-align: left;
+}
+.rg-dial {
+  position: relative;
+  width: 380px;
+  height: 380px;
+  margin: 0 auto;
+}
+.rg-dial svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+.ring-t {
+  fill: none;
+  stroke: rgb(var(--text-rgb) / 0.06);
+}
+.ring-a {
+  fill: none;
+  stroke-linecap: round;
+  transition: stroke-dasharray 0.3s linear;
+}
+.ring.is-sold .ring-a {
+  transition: stroke-dasharray 0.9s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+.ring.is-sold .ring-t {
+  stroke: rgb(var(--down-rgb) / 0.12);
+}
+.ring.k0 .ring-a {
+  stroke: var(--k0);
+}
+.ring.k1 .ring-a {
+  stroke: var(--k1);
+}
+.ring.k2 .ring-a {
+  stroke: var(--k2);
+}
+.ring.k3 .ring-a {
+  stroke: var(--k3);
+}
+.ring.k4 .ring-a {
+  stroke: var(--k4);
+}
+.ring.k5 .ring-a {
+  stroke: var(--k5);
+}
+.ring.k6 .ring-a {
+  stroke: var(--k6);
+}
+.rg-c {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+.rg-k {
+  font-family: var(--mono);
+  font-size: 9.5px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+.rg-v {
+  font-family: var(--display);
+  font-weight: 700;
+  font-size: 22px;
+  letter-spacing: -0.03em;
+  color: var(--text);
+  font-variant-numeric: tabular-nums;
+}
+.rg-l {
+  font-size: 10.5px;
+  color: var(--muted);
+}
+.rg-side {
+  min-width: 0;
+}
+.rg-side-h {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 8px;
+}
+.rg-title {
+  font-weight: 700;
+  font-size: 15px;
+  letter-spacing: -0.01em;
+}
+.rg-note {
+  font-family: var(--mono);
+  font-size: 11px;
+  color: var(--dim);
+}
+.rg-row {
+  display: grid;
+  grid-template-columns: 12px 1fr 1.25fr 46px 58px;
+  gap: 12px;
+  align-items: center;
+  height: 42px;
+  border-top: 1px solid var(--line);
+  font-size: 13.5px;
+}
+.rg-sw {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+}
+.rg-row.k0 .rg-sw {
+  background: var(--k0);
+}
+.rg-row.k1 .rg-sw {
+  background: var(--k1);
+}
+.rg-row.k2 .rg-sw {
+  background: var(--k2);
+}
+.rg-row.k3 .rg-sw {
+  background: var(--k3);
+}
+.rg-row.k4 .rg-sw {
+  background: var(--k4);
+}
+.rg-row.k5 .rg-sw {
+  background: var(--k5);
+}
+.rg-row.k6 .rg-sw {
+  background: var(--k6);
+}
+.rg-w {
+  font-family: var(--mono);
+  font-size: 12.5px;
+  color: var(--soft);
+}
+.rg-row.is-you .rg-w {
+  font-family: var(--sans);
+  font-weight: 700;
+  font-size: 13.5px;
+  color: var(--text);
+}
+.rg-h {
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+.rg-row.is-sold .rg-h {
+  color: var(--down);
+}
+.rg-x,
+.rg-s {
+  text-align: right;
+  font-family: var(--mono);
+  font-size: 12.5px;
+}
+.rg-s {
+  font-weight: 600;
+  color: var(--text);
+}
+.rg-foot {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding-top: 16px;
+  border-top: 1px solid var(--line);
+  font-size: 13px;
+  color: var(--muted);
+}
+.rg-foot b {
+  color: var(--text);
+}
+.rg-sell {
+  flex: none;
+  height: 38px;
+  padding: 0 18px;
+  border-radius: 999px;
+  border: 0;
+  background: var(--btn-a);
+  color: var(--btn-text);
+  font: inherit;
+  font-size: 13.5px;
+  font-weight: 600;
+  cursor: pointer;
+}
+@container (max-width: 760px) {
+  .rg-card {
+    grid-template-columns: 1fr;
+    gap: 18px;
+    padding: 18px 16px;
+  }
+  .rg-dial {
+    width: 270px;
+    height: 270px;
+  }
+  .rg-row {
+    grid-template-columns: 10px 1fr 1.3fr 36px 48px;
+    gap: 8px;
+    font-size: 12px;
+    height: 38px;
+  }
+  .rg-w {
+    font-size: 11px;
+  }
+  .rg-note {
+    display: none;
+  }
+  .rg-foot {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+}
+
+/* the sample round on the rewards page */
+.sample-round {
+  margin-bottom: 22px;
+}
+.sr-sum {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0;
+  margin: 6px 0 18px;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  overflow: hidden;
+}
+.sr-sum > div {
+  padding: 14px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+.sr-sum > div + div {
+  border-left: 1px solid var(--line);
+}
+.sr-sum dt {
+  font-size: 12px;
+  color: var(--muted);
+}
+.sr-sum dd {
+  margin: 0;
+  font-size: 22px;
+  color: var(--text);
+}
+.sr-sum dd.hl {
+  color: var(--accent);
+}
+.sr-sum .dim {
+  font-size: 12px;
+}
+@media (max-width: 640px) {
+  .sr-sum {
+    grid-template-columns: 1fr;
+  }
+  .sr-sum > div + div {
+    border-left: 0;
+    border-top: 1px solid var(--line);
+  }
+}
