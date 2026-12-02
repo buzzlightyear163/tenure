@@ -5,3 +5,6 @@ dist
 .api-build
 qa/
 *.log
+grafik/out/
+grafik/rings-card.png
+__pycache__/

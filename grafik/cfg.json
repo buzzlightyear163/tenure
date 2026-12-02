@@ -1,0 +1,105 @@
+{
+  "name": "TENURE",
+  "ticker": "TENURE",
+  "handle": "TenureTrade",
+  "domain": "tenure.trade",
+  "bio": "A launchpad on Raydium LaunchLab where every coin pays its fees to its own holders, by bag × hold time. 1× to 5× in 24 hours. Sell, and your clock starts over.",
+  "palette": {
+    "bg": "#050a1c",
+    "bg2": "#0d1a46",
+    "ink": "#f2f5ff",
+    "ink2": "#8c98c4",
+    "accent": "#2f63ff",
+    "accent2": "#8fb0ff"
+  },
+  "font": "manrope",
+  "seed": 0,
+  "mark": "<path fill='currentColor' d='M50 50 L50 14 A36 36 0 1 1 16.17 62.31 Z'/><circle cx='50' cy='50' r='44' fill='none' stroke='currentColor' stroke-width='5'/>",
+  "pfp": {
+    "style": "color",
+    "scale": 0.5
+  },
+  "banner": {
+    "bg": "solid",
+    "text": "spaced",
+    "line": "Paid to flip hold",
+    "strike": "flip",
+    "size": 60,
+    "tint": 0.12
+  },
+  "launch": {
+    "layout": "live",
+    "bg": "aurora",
+    "line": "TENURE V1 IS LIVE"
+  },
+  "variants": [
+    {
+      "id": "a"
+    },
+    {
+      "id": "b",
+      "palette": {
+        "bg": "#f6f5f1",
+        "bg2": "#ffffff",
+        "ink": "#111214",
+        "ink2": "#6b6b72",
+        "accent": "#2457f5",
+        "accent2": "#13306e"
+      },
+      "pfp": {
+        "style": "tint",
+        "scale": 0.5,
+        "glow": 0.08
+      },
+      "banner": {
+        "bg": "dots",
+        "text": "headline",
+        "h1": [
+          "Time is",
+          "your share."
+        ],
+        "accent": "share.",
+        "cloud": false,
+        "from": 0.42,
+        "peak": 0.7,
+        "x": 470,
+        "y": 110,
+        "size": 92
+      },
+      "launch": {
+        "layout": "hero",
+        "bg": "solid",
+        "h1": [
+          "Time is",
+          "your share."
+        ],
+        "accent": "share.",
+        "sub": "Live on Raydium LaunchLab. Paid by bag × hold time.",
+        "shot": "file:///home/claude/tenure/grafik/rings-card.png"
+      }
+    },
+    {
+      "id": "c",
+      "palette": {
+        "bg": "#060B14",
+        "bg2": "#0D1626",
+        "ink": "#eef3f8",
+        "ink2": "#8b98a8",
+        "accent": "#9FD8FF",
+        "accent2": "#3f7fb0"
+      },
+      "pfp": {
+        "style": "dark",
+        "scale": 0.46
+      },
+      "banner": {
+        "bg": "ribbon",
+        "text": "none"
+      },
+      "launch": {
+        "layout": "wordmark",
+        "bg": "aurora"
+      }
+    }
+  ]
+}

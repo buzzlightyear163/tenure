@@ -6,9 +6,9 @@
 export function Mark({ size = 28, className }: { size?: number; className?: string }) {
   return (
     <svg data-mark className={className} width={size} height={size} viewBox="0 0 64 64" aria-hidden="true">
-      <circle cx="32" cy="32" r="30" style={{ fill: "var(--brand2)" }} />
-      <path d="M32 32 L32 9 A23 23 0 1 1 10.39 39.87 Z" style={{ fill: "var(--accent3)" }} />
-      <circle cx="32" cy="32" r="4.5" style={{ fill: "var(--brand2)" }} />
+      <circle cx="32" cy="32" r="30" style={{ fill: "var(--brand)" }} />
+      <path d="M32 32 L32 9 A23 23 0 1 1 10.39 39.87 Z" style={{ fill: "var(--panel)" }} />
+      <circle cx="32" cy="32" r="4.5" style={{ fill: "var(--brand)" }} />
     </svg>
   );
 }
