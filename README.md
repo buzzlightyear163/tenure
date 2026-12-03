@@ -56,6 +56,6 @@ Byggd från launchpad-mallen (MOAT-motorn). Hero: holders som ringar som sluts e
 | `src/brand/scenes/Rings.tsx`, `sim.ts` | hero-ringarna |
 | `src/brand/SampleRound.tsx` | exempelrundan på /rewards |
 | `api/_lib/holders.ts` | hold-tid per token och tenure-siffran |
-| `grafik/` | pfp, banner, launch-bild och X-kit |
+| `grafik/` | pfp.jpg, banner.jpg, launch.jpg, og.jpg (variant B, logga E), cfg.json för omrendering, x-kit.md och x-kit-280.md |
 
 Skript (körs av Claude, inte för hand): `scripts/qa.py`, `scripts/brand_assets.py`, `scripts/preview_themes.py`.
