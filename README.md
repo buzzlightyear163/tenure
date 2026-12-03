@@ -1,7 +1,7 @@
 Kategori: Launchpad
 Tagline: Your hold time is your share.
 Plattform: Raydium LaunchLab (egen plattform-config, skapas på /setup)
-CA: (fylls i vid launch, TOKEN_CA i Vercel)   Domän: tenure.trade   X: @TenureTrade
+CA: (fylls i vid launch, TOKEN_CA i Vercel)   Domän: tenure.trade (Vercel: tenure-sigma.vercel.app)   X: @TenureTrade
 
 # TENURE ($TENURE)
 
@@ -32,7 +32,7 @@ Byggd från launchpad-mallen (MOAT-motorn). Hero: holders som ringar som sluts e
 
 ## Fyll i vid launch
 
-1. **Vercel:** importera repot (Framework: Vite), koppla en Blob store och sätt `RPC_URL` till en Helius-nyckel.
+1. **Vercel:** projektet `tenure` finns (Vite) med Blob store `tenure-blob` kopplad. Sätt `RPC_URL` till en Helius-nyckel.
 2. **Treasury:** ny Phantom-plånbok med cirka 0,05 SOL. Öppna `/setup`, koppla plånboken och godkänn en gång.
 3. Sätt `PLATFORM_ADMIN` i Vercel till plånbokens adress och deploya om.
 4. Launcha första coinen från `/launch`. Lägg dess CA i `PROOF_LAUNCH` i `shared/brand.ts`.
