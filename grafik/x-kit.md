@@ -58,7 +58,7 @@ Time is your share.
 ```
 Svar 1 – CA (direkt under):
 ```text
-CA: [CA]
+CA: F9L831FeAKRkuSnz9KDtzUQR5PSpvwps1MR6YYVEY1jc
 
 The only $TENURE contract. Trades on Raydium LaunchLab.
 ```
@@ -66,7 +66,7 @@ The only $TENURE contract. Trades on Raydium LaunchLab.
 ## Efter launch
 1. Första timmarna – CA och kärnan (224 tecken)
 ```text
-CA: [CA]
+CA: F9L831FeAKRkuSnz9KDtzUQR5PSpvwps1MR6YYVEY1jc
 
 TENURE is a launchpad where every coin's fees go back to its holders by bag × hold time. 1× on the buy, 5× after 24 hours. Sell and the clock resets.
 

@@ -1,7 +1,7 @@
 Kategori: Launchpad
 Tagline: Your hold time is your share.
 Plattform: Raydium LaunchLab (egen plattform-config, skapas på /setup)
-CA: (fylls i vid launch, TOKEN_CA i Vercel)   Domän: tenure.trade (Vercel: tenure-sigma.vercel.app)   X: @TenureTrade
+CA: F9L831FeAKRkuSnz9KDtzUQR5PSpvwps1MR6YYVEY1jc   Domän: tenure.trade (Vercel: tenure-sigma.vercel.app)   X: @TenureTrade
 
 # TENURE ($TENURE)
 

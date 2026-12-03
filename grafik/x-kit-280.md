@@ -38,7 +38,7 @@ tenure.trade
 ```
 Svar 1 – CA (105/280):
 ```text
-CA: [CA]
+CA: F9L831FeAKRkuSnz9KDtzUQR5PSpvwps1MR6YYVEY1jc
 
 The only $TENURE contract. Trades on Raydium LaunchLab.
 ```
@@ -56,7 +56,7 @@ Try it: hit "Sell half your bag" on the homepage.
 ## Efter launch
 1. Första timmarna – CA och kärnan (213/280)
 ```text
-CA: [CA]
+CA: F9L831FeAKRkuSnz9KDtzUQR5PSpvwps1MR6YYVEY1jc
 
 TENURE is a LaunchLab launchpad that splits each coin's fees by bag × hold time. Hold a day and you weigh 5× a fresh buy of the same size.
 

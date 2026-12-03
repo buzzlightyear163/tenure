@@ -10,7 +10,7 @@ export const BRAND = {
     "A launchpad on Raydium LaunchLab where every coin pays its fees to its own holders, weighted by bag × hold time. Weight grows from 1× to 5× over 24 hours, and a sell resets the clock.",
   domain: "tenure.trade", // without https://. SITE_URL in Vercel overrides it
   x: "TenureTrade", // X handle without @. X_URL in Vercel overrides the link
-  ca: "", // the project's own coin. TOKEN_CA in Vercel overrides it. Shown only once it exists on chain
+  ca: "F9L831FeAKRkuSnz9KDtzUQR5PSpvwps1MR6YYVEY1jc", // the project's own coin. TOKEN_CA in Vercel overrides it. Shown only once it exists on chain
 };
 
 // The first coin launched through this platform, kept on the site as proof the launch flow works.
